@@ -10,7 +10,7 @@ Estudo Sistemas de Informação no IFAL, em Maceió, e sou bolsista PIBIC/CNPq n
 |---|---|---|
 | [Internações em Botucatu](https://github.com/guilhermedopp/datasus-botucatu-pibic) ([painel](https://guilhermedopp.github.io/datasus-botucatu-pibic/)) | Pipeline e painel aberto com 11 anos de internações do SUS, da minha pesquisa no INPE | Python, Pandas, ECharts |
 | [Alerta de calor para idosos](https://github.com/guilhermedopp/alerta-calor) | Caixa de baixo custo com IA embarcada que avisa o cuidador, mesmo sem internet | ESP32, C, Python, KiCad |
-| [Rastria](https://github.com/Dom1ng0s/RastrIA) ([site](https://rastria.up.railway.app)) | Plataforma de saúde para instituições, submetida ao Programa Centelha 3 | Django, React, PostgreSQL |
+| [Rastria](https://github.com/Dom1ng0s/RastrIA) ([site](https://rastria.up.railway.app)) | Plataforma de saúde para instituições, em produção | Django, React, PostgreSQL |
 | [NBA Analytics Platform](https://github.com/guilhermedopp/nba-analytics-platform) | ETL e painel de métricas de eficiência da liga | Python, PostgreSQL, Docker |
 | [VIVER+](https://github.com/guilhermedopp/viver-mais) | Rede social para pessoas com mais de 60 anos, com chat e uso offline | Java, Javalin, MySQL |
 | [SIGEO-PS](https://github.com/EnioJr18/SIGEO-PS) | Mapa que liga voluntários a projetos sociais | Django, PostGIS, React |
